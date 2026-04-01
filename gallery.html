@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - Eatery Restaurant</title>
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- CSS Smooth Scrolling -->
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body>
+    
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-utensils text-warning me-2"></i>
+                <span class="brand-text">Eatery</span>
+            </a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="menu.html">Menu</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="team.html">Team</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header bg-dark text-white py-5">
+        <div class="container text-center">
+            <h1 class="display-4 fw-bold mb-3">Gallery</h1>
+            <p class="lead">Experience our restaurant through images</p>
+        </div>
+    </section>
+
+    <!-- Restaurant Interior Gallery -->
+    <section class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-heading">Restaurant Interior</h2>
+                <p class="lead text-muted">Elegant ambiance and comfortable dining spaces</p>
+            </div>
+            
+            <div class="row g-3 gallery-grid">
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=400&h=400&fit=crop" alt="Dining Area" class="img-fluid">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-search-plus text-white"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=400&h=400&fit=crop" alt="Bar Area" class="img-fluid">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-search-plus text-white"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=400&h=400&fit=crop" alt="Private Dining" class="img-fluid">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-search-plus text-white"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1551632436-cbf8dd35adfa?w=400&h=400&fit=crop" alt="Lounge Area" class="img-fluid">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-search-plus text-white"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?w=400&h=400&fit=crop" alt="Entrance" class="img-fluid">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-search-plus text-white"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=400&h=400&fit=crop" alt="Main Dining" class="img-fluid">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-search-plus text-white"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=400&h=400&fit=crop" alt="Wine Cellar" class="img-fluid">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-search-plus text-white"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=400&h=400&fit=crop" alt="Terrace" class="img-fluid">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-search-plus text-white"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Food Gallery -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-heading">Our Signature Dishes</h2>
+                <p class="lead text-muted">Culinary masterpieces from our kitchen</p>
+            </div>
+            
+            <div class="row g-3 gallery-grid">
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=400&h=400&fit=crop" alt="Grilled Salmon" class="img-fluid">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-search-plus text-white"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=400&h=400&fit=crop" alt="Prime Steak" class="img-fluid">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-search-plus text-white"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=400&h=400&fit=crop" alt="Truffle Pasta" class="img-fluid">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-search-plus text-white"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?w=400&h=400&fit=crop" alt="Caesar Salad" class="img-fluid">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-search-plus text-white"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1565958011703-44f9829baeed?w=400&h=400&fit=crop" alt="Gourmet Burger" class="img-fluid">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-search-plus text-white"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=400&h=400&fit=crop" alt="Chocolate Dessert" class="img-fluid">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-search-plus text-white"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=400&h=400&fit=crop" alt="Tiramisu" class="img-fluid">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-search-plus text-white"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1564900650168-68408e4b5ef5?w=400&h=400&fit=crop" alt="Crème Brûlée" class="img-fluid">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-search-plus text-white"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Events & Special Occasions Gallery -->
+    <section class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-heading">Events & Celebrations</h2>
+                <p class="lead text-muted">Creating memorable moments for special occasions</p>
+            </div>
+            
+            <div class="row g-3 gallery-grid">
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1511799541232-644a8b5b23a1?w=400&h=400&fit=crop" alt="Wedding Reception" class="img-fluid">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-search-plus text-white"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1469371670807-013ccf25116d?w=400&h=400&fit=crop" alt="Birthday Celebration" class="img-fluid">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-search-plus text-white"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1519452575417-564c1401ecc4?w=400&h=400&fit=crop" alt="Corporate Event" class="img-fluid">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-search-plus text-white"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?w=400&h=400&fit=crop" alt="Anniversary Dinner" class="img-fluid">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-search-plus text-white"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Behind the Scenes Gallery -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-heading">Behind the Scenes</h2>
+                <p class="lead text-muted">Our talented team in action</p>
+            </div>
+            
+            <div class="row g-3 gallery-grid">
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?w=400&h=400&fit=crop" alt="Chef at Work" class="img-fluid">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-search-plus text-white"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1581299894007-aaa50297cf16?w=400&h=400&fit=crop" alt="Kitchen Team" class="img-fluid">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-search-plus text-white"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=400&h=400&fit=crop" alt="Cooking Process" class="img-fluid">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-search-plus text-white"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=400&h=400&fit=crop" alt="Plating" class="img-fluid">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-search-plus text-white"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="py-5 bg-dark text-white">
+        <div class="container text-center">
+            <h2 class="mb-4">Experience It in Person</h2>
+            <p class="lead mb-4">Visit us and see why our guests love dining at Eatery</p>
+            <div class="d-flex justify-content-center gap-3">
+                <a href="contact.html" class="btn btn-warning btn-lg">Book a Table</a>
+                <a href="menu.html" class="btn btn-outline-warning btn-lg">View Menu</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="d-flex align-items-center mb-3">
+                        <i class="fas fa-utensils text-warning me-2"></i>
+                        <span class="brand-text fs-4">Eatery</span>
+                    </div>
+                    <p class="text-muted">Fine dining restaurant serving exceptional cuisine since 2010.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <div class="social-icons mb-3">
+                        <a href="#" class="text-white me-3"><i class="fab fa-facebook fs-5"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-twitter fs-5"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-instagram fs-5"></i></a>
+                        <a href="#" class="text-white"><i class="fab fa-linkedin fs-5"></i></a>
+                    </div>
+                    <p class="text-muted small mb-0">&copy; 2024 Eatery. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <a href="index.html" class="back-to-top">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

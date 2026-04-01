@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eatery -  Restaurant</title>
+    
+   
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+   
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+   
+    <link rel="stylesheet" href="style.css">
+    
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+    <link rel="icon" href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlZmsNssJnJ1DfkHrssydcs5FxIdrxcZJV9Q&s">
+</head>
+<body>
+    
+    
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#home">
+                <i class="fas fa-utensils text-warning me-2"></i>
+                <span class="brand-text">Eatery</span>
+            </a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="menu.html">Menu</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="team.html">Team</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    
+    <section id="home" class="hero-section">
+        <div class="hero-overlay"></div>
+        <div class="container h-100">
+            <div class="row h-100 align-items-center">
+                <div class="col-lg-8 mx-auto text-center">
+                    <div class="hero-content">
+                        <h1 class="display-2 fw-bold text-white mb-4 animate-fade-in">Welcome to Eatery</h1>
+                        <p class="lead text-white mb-5 animate-fade-in-delay">Experience fine dining at its best with our exquisite cuisine and elegant atmosphere</p>
+                        <a href="contact.html" class="btn btn-warning btn-lg px-5 py-3 animate-fade-in-delay-2">Book a Table</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-heading">About Our Restaurant</h2>
+                <p class="lead text-muted">A culinary journey like no other</p>
+            </div>
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <div class="about-image">
+                        <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=600&h=400&fit=crop" alt="Restaurant Interior" class="img-fluid rounded shadow">
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="about-content">
+                        <p class="mb-3">Founded in 2010, Eatery has been serving exceptional cuisine for over a decade. Our commitment to quality ingredients and innovative cooking techniques has made us a destination for food lovers.</p>
+                        <p class="mb-4">Our talented chefs combine traditional techniques with modern creativity to deliver unforgettable dining experiences. Every dish is carefully crafted using the finest locally-sourced ingredients.</p>
+                        <div class="row">
+                            <div class="col-6 mb-3">
+                                <div class="d-flex align-items-center">
+                                    <i class="fas fa-award text-warning fa-2x me-3"></i>
+                                    <div>
+                                        <h5 class="mb-0">Award Winning</h5>
+                                        <small class="text-muted">Best Restaurant 2023</small>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-6 mb-3">
+                                <div class="d-flex align-items-center">
+                                    <i class="fas fa-users text-warning fa-2x me-3"></i>
+                                    <div>
+                                        <h5 class="mb-0">Expert Chefs</h5>
+                                        <small class="text-muted">Professional Team</small>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="text-center mt-4">
+                            <a href="about.html" class="btn btn-warning btn-lg px-4">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="featured-menu" class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-heading">Featured Dishes</h2>
+                <p class="lead text-muted">Taste our most popular creations</p>
+            </div>
+            <div class="row g-4">
+               
+                <div class="col-md-6 col-lg-4">
+                    <div class="card menu-card h-100 border-0 shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=400&h=300&fit=crop" class="card-img-top" alt="Grilled Salmon">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-start mb-2">
+                                <h5 class="card-title">Grilled Salmon</h5>
+                                <span class="text-warning fw-bold">$28</span>
+                            </div>
+                            <p class="card-text text-muted">Fresh Atlantic salmon with lemon butter sauce</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="card menu-card h-100 border-0 shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=400&h=300&fit=crop" class="card-img-top" alt="Steak">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-start mb-2">
+                                <h5 class="card-title">Prime Ribeye</h5>
+                                <span class="text-warning fw-bold">$45</span>
+                            </div>
+                            <p class="card-text text-muted">12oz prime cut with herb butter and red wine reduction</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="card menu-card h-100 border-0 shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=400&h=300&fit=crop" class="card-img-top" alt="Pasta">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-start mb-2">
+                                <h5 class="card-title">Truffle Pasta</h5>
+                                <span class="text-warning fw-bold">$32</span>
+                            </div>
+                            <p class="card-text text-muted">Homemade pasta with black truffle and parmesan</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-4">
+                <a href="menu.html" class="btn btn-warning btn-lg px-4">View Full Menu</a>
+            </div>
+        </div>
+    </section>
+
+   
+    <section class="py-5 bg-dark text-white">
+        <div class="container text-center">
+            <h2 class="mb-4">Ready to Experience Fine Dining?</h2>
+            <p class="lead mb-4">Visit us today or book your table online</p>
+            <div class="d-flex justify-content-center gap-3">
+                <a href="contact.html" class="btn btn-warning btn-lg">Book a Table</a>
+                <a href="menu.html" class="btn btn-outline-warning btn-lg">View Menu</a>
+            </div>
+        </div>
+    </section>
+
+   
+    <footer class="bg-dark text-white py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="d-flex align-items-center mb-3">
+                        <i class="fas fa-utensils text-warning me-2"></i>
+                        <span class="brand-text fs-4">Eatery</span>
+                    </div>
+                    <p class="text-muted">Fine dining restaurant serving exceptional cuisine since 2010.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <div class="social-icons mb-3">
+                        <a href="#" class="text-white me-3"><i class="fab fa-facebook fs-5"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-twitter fs-5"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-instagram fs-5"></i></a>
+                        <a href="#" class="text-white"><i class="fab fa-linkedin fs-5"></i></a>
+                    </div>
+                    <p class="text-muted small mb-0">&copy; 2024 Eatery. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+   
+    <a href="#home" class="back-to-top">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

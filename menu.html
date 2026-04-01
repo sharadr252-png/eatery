@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu - Eatery Restaurant</title>
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- CSS Smooth Scrolling -->
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body>
+    
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-utensils text-warning me-2"></i>
+                <span class="brand-text">Eatery</span>
+            </a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="menu.html">Menu</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="team.html">Team</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header bg-dark text-white py-5">
+        <div class="container text-center">
+            <h1 class="display-4 fw-bold mb-3">Our Menu</h1>
+            <p class="lead">Discover our exquisite selection of dishes</p>
+        </div>
+    </section>
+
+    <!-- Appetizers Section -->
+    <section class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-heading">Appetizers</h2>
+                <p class="lead text-muted">Start your culinary journey</p>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="card menu-card h-100 border-0 shadow-sm">
+                       <img src="salad1.jfif" alt="Caesar Salad">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-start mb-2">
+                                <h5 class="card-title">Caesar Salad</h5>
+                                <span class="text-warning fw-bold">$18</span>
+                            </div>
+                            <p class="card-text text-muted">Crisp romaine, parmesan, croutons, and house-made Caesar dressing</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-4">
+                    <div class="card menu-card h-100 border-0 shadow-sm">
+                        <img src="Bruschetta.jfif" alt="Bruschetta">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-start mb-2">
+                                <h5 class="card-title">Bruschetta</h5>
+                                <span class="text-warning fw-bold">$14</span>
+                            </div>
+                            <p class="card-text text-muted">Toasted bread with fresh tomatoes, basil, garlic, and olive oil</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-4">
+                    <div class="card menu-card h-100 border-0 shadow-sm">
+                        <img src="soup.jfif" alt="Tomato Basil Soup">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-start mb-2">
+                                <h5 class="card-title">Tomato Basil Soup</h5>
+                                <span class="text-warning fw-bold">$12</span>
+                            </div>
+                            <p class="card-text text-muted">Fresh tomatoes and basil with a touch of cream, served with croutons</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Courses Section -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-heading">Main Courses</h2>
+                <p class="lead text-muted">Our signature dishes</p>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="card menu-card h-100 border-0 shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=400&h=300&fit=crop" class="card-img-top" alt="Grilled Salmon">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-start mb-2">
+                                <h5 class="card-title">Grilled Salmon</h5>
+                                <span class="text-warning fw-bold">$28</span>
+                            </div>
+                            <p class="card-text text-muted">Fresh Atlantic salmon with lemon butter sauce, served with seasonal vegetables</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-4">
+                    <div class="card menu-card h-100 border-0 shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=400&h=300&fit=crop" class="card-img-top" alt="Steak">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-start mb-2">
+                                <h5 class="card-title">Prime Ribeye</h5>
+                                <span class="text-warning fw-bold">$45</span>
+                            </div>
+                            <p class="card-text text-muted">12oz prime cut with herb butter, roasted potatoes, and red wine reduction</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-4">
+                    <div class="card menu-card h-100 border-0 shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=400&h=300&fit=crop" class="card-img-top" alt="Pasta">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-start mb-2">
+                                <h5 class="card-title">Truffle Pasta</h5>
+                                <span class="text-warning fw-bold">$32</span>
+                            </div>
+                            <p class="card-text text-muted">Homemade pasta with black truffle, parmesan, and white wine sauce</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-4">
+                    <div class="card menu-card h-100 border-0 shadow-sm">
+                       <img src="burger.jfif" alt="Wagyu Burger">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-start mb-2">
+                                <h5 class="card-title">Wagyu Burger</h5>
+                                <span class="text-warning fw-bold">$26</span>
+                            </div>
+                            <p class="card-text text-muted">Premium wagyu beef with caramelized onions, aged cheddar, and truffle aioli</p>
+                        </div>
+                    </div>
+                </div>
+                
+                 <div class="col-md-6 col-lg-4">
+                    <div class="card menu-card h-100 border-0 shadow-sm">
+                        <img src="herb.jfif" alt="Herb Chicken">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-start mb-2">
+                                <h5 class="card-title">Herb Chicken</h5>
+                                <span class="text-warning fw-bold">$24</span>
+                            </div>
+                            <p class="card-text text-muted">Free-range chicken with herbs de Provence, roasted vegetables, and pan jus</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-4">
+                    <div class="card menu-card h-100 border-0 shadow-sm">
+                        <img src="download.jfif" alt="Lobster Tail">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-start mb-2">
+                                <h5 class="card-title">Lobster Tail</h5>
+                                <span class="text-warning fw-bold">$52</span>
+                            </div>
+                            <p class="card-text text-muted">Maine lobster tail with garlic butter, served with risotto and asparagus</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Desserts Section -->
+    <section class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-heading">Desserts</h2>
+                <p class="lead text-muted">Sweet endings to your meal</p>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="card menu-card h-100 border-0 shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=400&h=300&fit=crop" class="card-img-top" alt="Chocolate Soufflé">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-start mb-2">
+                                <h5 class="card-title">Chocolate Soufflé</h5>
+                                <span class="text-warning fw-bold">$15</span>
+                            </div>
+                            <p class="card-text text-muted">Warm chocolate soufflé with vanilla ice cream and fresh berries</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-4">
+                    <div class="card menu-card h-100 border-0 shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=400&h=300&fit=crop" class="card-img-top" alt="Tiramisu">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-start mb-2">
+                                <h5 class="card-title">Tiramisu</h5>
+                                <span class="text-warning fw-bold">$14</span>
+                            </div>
+                            <p class="card-text text-muted">Classic Italian dessert with espresso-soaked ladyfingers and mascarpone</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-4">
+                    <div class="card menu-card h-100 border-0 shadow-sm">
+                         <img src="download (1).jfif" alt="Creme Brulee">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-start mb-2">
+                                <h5 class="card-title">Creme Brulee</h5>
+                                <span class="text-warning fw-bold">$13</span>
+                            </div>
+                            <p class="card-text text-muted">Vanilla custard with caramelized sugar top, served with fresh berries</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Beverages Section -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-heading">Beverages</h2>
+                <p class="lead text-muted">Perfect pairings for your meal</p>
+            </div>
+            
+            <div class="row">
+                <div class="col-lg-6">
+                    <h4 class="mb-4">Wine Selection</h4>
+                    <div class="menu-list">
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <div>
+                                <h6 class="mb-0">Chardonnay</h6>
+                                <small class="text-muted">Napa Valley, California</small>
+                            </div>
+                            <span class="text-warning fw-bold">$12/glass</span>
+                        </div>
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <div>
+                                <h6 class="mb-0">Cabernet Sauvignon</h6>
+                                <small class="text-muted">Bordeaux, France</small>
+                            </div>
+                            <span class="text-warning fw-bold">$14/glass</span>
+                        </div>
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <div>
+                                <h6 class="mb-0">Pinot Noir</h6>
+                                <small class="text-muted">Oregon, USA</small>
+                            </div>
+                            <span class="text-warning fw-bold">$13/glass</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-6">
+                    <h4 class="mb-4">Cocktails & More</h4>
+                    <div class="menu-list">
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <div>
+                                <h6 class="mb-0">Classic Mojito</h6>
+                                <small class="text-muted">Rum, mint, lime, soda</small>
+                            </div>
+                            <span class="text-warning fw-bold">$10</span>
+                        </div>
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <div>
+                                <h6 class="mb-0">Espresso Martini</h6>
+                                <small class="text-muted">Vodka, espresso, coffee liqueur</small>
+                            </div>
+                            <span class="text-warning fw-bold">$12</span>
+                        </div>
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <div>
+                                <h6 class="mb-0">Fresh Juice</h6>
+                                <small class="text-muted">Orange, apple, or cranberry</small>
+                            </div>
+                            <span class="text-warning fw-bold">$6</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="py-5 bg-dark text-white">
+        <div class="container text-center">
+            <h2 class="mb-4">Ready to Dine With Us?</h2>
+            <p class="lead mb-4">Reserve your table and experience our culinary delights</p>
+            <a href="contact.html" class="btn btn-warning btn-lg px-5">Book a Table</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="d-flex align-items-center mb-3">
+                        <i class="fas fa-utensils text-warning me-2"></i>
+                        <span class="brand-text fs-4">Eatery</span>
+                    </div>
+                    <p class="text-muted">Fine dining restaurant serving exceptional cuisine since 2010.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <div class="social-icons mb-3">
+                        <a href="#" class="text-white me-3"><i class="fab fa-facebook fs-5"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-twitter fs-5"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-instagram fs-5"></i></a>
+                        <a href="#" class="text-white"><i class="fab fa-linkedin fs-5"></i></a>
+                    </div>
+                    <p class="text-muted small mb-0">&copy; 2024 Eatery. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <a href="index.html" class="back-to-top">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
